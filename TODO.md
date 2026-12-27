@@ -5,3 +5,13 @@
 - [ ] **ML-03 - Develop independent framework adapters**: Implement separate PyTorch, JAX, TensorFlow and scikit-learn integrations; avoid artificial model equivalence.
 - [ ] **ML-04 - Test split isolation and reproducibility**: Prevent leakage across train/validation/test data; compare repeat runs and uncertainty metrics.
 - [ ] **ML-05 - Qualify CPU and GPU execution**: Measure memory, throughput, numerical agreement and resource use on supported Linux targets.
+
+## Implementation checkpoints
+
+Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
+
+- [ ] **ML-01.1 - Define group-aware split manifests**: Partition by independent simulated universe, catalog or time realization, rather than correlated windows. Reject overlap and keep preprocessing fitted to train data.
+- [ ] **ML-02.1 - Implement task-specific metrics**: Define PSD reconstruction error, detection operating curves, parameter bias and interval coverage; test zero denominators, masks and aggregation.
+- [ ] **ML-03.1 - Define framework adapter contracts**: Keep training, serialization and hardware execution framework-specific; compare identical data manifests and metric outputs across frameworks.
+- [ ] **ML-04.1 - Evaluate predictive calibration and distribution shift**: Define independent calibration datasets and controlled out-of-distribution cases. Test repeatability and uncertainty coverage against known simulated truth.
+- [ ] **ML-05.1 - Benchmark model data pipelines**: Measure resident memory, transfer volume, batch throughput and reproducibility on CPU and available CUDA/ROCm devices.

@@ -46,3 +46,19 @@ Measure memory, throughput, numerical agreement and resource use on supported Li
 2. Implement the domain-specific functionality and compare against documented references.
 3. Integrate compatible dependency releases with contract tests.
 4. Qualify Linux distribution artifacts and document limitations.
+
+## Implementation sequence and acceptance
+
+Own shared datasets, experiment manifests, split rules and metrics. Detector-specific network architectures and training experiments remain in LISA-ML-DL and ET-ML-DL.
+
+Start with contracts and independently runnable synthetic fixtures. Implement model families in isolation; integrate only compatible interfaces. Run scientific reference comparisons separately from software checks.
+
+| Checkpoint | Parent | Work | Acceptance evidence |
+| --- | --- | --- | --- |
+| ML-01.1 | ML-01 | Define group-aware split manifests | Partition by independent simulated universe, catalog or time realization, rather than correlated windows. Reject overlap and keep preprocessing fitted to train data. |
+| ML-02.1 | ML-02 | Implement task-specific metrics | Define PSD reconstruction error, detection operating curves, parameter bias and interval coverage; test zero denominators, masks and aggregation. |
+| ML-03.1 | ML-03 | Define framework adapter contracts | Keep training, serialization and hardware execution framework-specific; compare identical data manifests and metric outputs across frameworks. |
+| ML-04.1 | ML-04 | Evaluate predictive calibration and distribution shift | Define independent calibration datasets and controlled out-of-distribution cases. Test repeatability and uncertainty coverage against known simulated truth. |
+| ML-05.1 | ML-05 | Benchmark model data pipelines | Measure resident memory, transfer volume, batch throughput and reproducibility on CPU and available CUDA/ROCm devices. |
+
+Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.
