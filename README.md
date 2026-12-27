@@ -10,6 +10,8 @@ Dataset manifests, split identifiers, common metric contracts, experiment config
 
 `DatasetSplit` checks disjoint group identifiers across training, validation and test subsets. Independent identifiers alone do not prove physical independence.
 
+Finite predictive-draw ranks and discrete rank histograms complement regression and interval-coverage metrics.
+
 Framework-neutral metric implementations complement group-aware split contracts: threshold detection counts, parameter bias and RMSE, log10 PSD reconstruction errors and inclusive interval coverage.
 
 ## Technology

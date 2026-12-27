@@ -19,3 +19,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current implementation evidence
 
 - ML-02.1: Framework-neutral metric implementations complement group-aware split contracts: threshold detection counts, parameter bias and RMSE, log10 PSD reconstruction errors and inclusive interval coverage. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
+
+## Current spectral research implementation
+
+- Finite predictive-draw ranks and discrete rank histograms complement regression and interval-coverage metrics. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
