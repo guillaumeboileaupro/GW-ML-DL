@@ -19,3 +19,9 @@
 - ML-05: Measure memory, throughput, numerical agreement and resource use on supported Linux targets.
 
 Scientific results and performance targets are not established by documentation or contract tests alone.
+
+## Implemented numerical reference and current limitations
+
+- ML-02.1: tests exercise threshold equality, absent classes, analytic bias and RMSE, extreme scales, log PSD error, coverage, invalid values and length mismatches.
+- False-positive fraction is per evaluation observation, not an event rate per observing time. Undefined class-conditional fractions are represented by None; invalid PSD bins require an explicit upstream mask.
+- Limitations: no trained network, confidence intervals, grouped aggregation, backend comparisons or physical benchmark yet.

@@ -10,6 +10,8 @@ Dataset manifests, split identifiers, common metric contracts, experiment config
 
 `DatasetSplit` checks disjoint group identifiers across training, validation and test subsets. Independent identifiers alone do not prove physical independence.
 
+Framework-neutral metric implementations complement group-aware split contracts: threshold detection counts, parameter bias and RMSE, log10 PSD reconstruction errors and inclusive interval coverage.
+
 ## Technology
 
 Python with optional PyTorch, JAX, TensorFlow and scikit-learn backends. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.

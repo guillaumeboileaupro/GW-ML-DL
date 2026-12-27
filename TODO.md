@@ -15,3 +15,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **ML-03.1 - Define framework adapter contracts**: Keep training, serialization and hardware execution framework-specific; compare identical data manifests and metric outputs across frameworks.
 - [ ] **ML-04.1 - Evaluate predictive calibration and distribution shift**: Define independent calibration datasets and controlled out-of-distribution cases. Test repeatability and uncertainty coverage against known simulated truth.
 - [ ] **ML-05.1 - Benchmark model data pipelines**: Measure resident memory, transfer volume, batch throughput and reproducibility on CPU and available CUDA/ROCm devices.
+
+## Current implementation evidence
+
+- ML-02.1: Framework-neutral metric implementations complement group-aware split contracts: threshold detection counts, parameter bias and RMSE, log10 PSD reconstruction errors and inclusive interval coverage. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
