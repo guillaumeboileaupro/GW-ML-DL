@@ -30,3 +30,5 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] Extend dataset manifests with physical observable, calibration, theoretical versus empirical spectral kind, observation duration, sample interval, model/dependency IDs, independent realization groups and versioned qualification evidence. Reject missing or incompatible fields at scientific-training entry points.
 - [ ] Treat existing analytic covariance draws as numerical estimator fixtures, not qualified detector observations; validate metrics on independently generated time-series-derived periodograms before comparing frameworks.
+
+- [x] Add an observation admission contract: explicit detector observable, spectral estimator metadata, band, calibration, model identity, group and data SHA-256; require a separately supplied approved evidence mapping and reject duplicate data or split mismatches. `tests/test_observations.py` verifies negative cases. Detector-specific training ingestion remains open; metadata checks alone cannot validate instrument physics.
