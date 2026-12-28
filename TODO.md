@@ -32,3 +32,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] Treat existing analytic covariance draws as numerical estimator fixtures, not qualified detector observations; validate metrics on independently generated time-series-derived periodograms before comparing frameworks.
 
 - [x] Add an observation admission contract: explicit detector observable, spectral estimator metadata, band, calibration, model identity, group and data SHA-256; require a separately supplied approved evidence mapping and reject duplicate data or split mismatches. `tests/test_observations.py` verifies negative cases. Detector-specific training ingestion remains open; metadata checks alone cannot validate instrument physics.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **ML-01.2**: Adapt admission metadata to the versioned GW-Core spectral provenance envelope. Test contradictory kind, FFT grid, calibration and source checksum; distinguish estimator segment count from independent coefficient multiplicity. Keep physically approved evidence external to metadata validation.
+- [ ] **ML-04.2**: Add reusable identifiability-negative-control evaluation for distinct latent parameters yielding identical model CSD. Check calibration/rank behavior with unidentifiable nuisance amplitude and distribution shifts before detector-specific scientific comparisons.
