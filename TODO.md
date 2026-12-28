@@ -25,3 +25,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - Finite predictive-draw ranks and discrete rank histograms complement regression and interval-coverage metrics. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
 
 - ML-02.1 / ML-04.1 (partial): Added Hermitian CSD features, separate noise/signal covariance errors, independent complex Wishart draws and finite-sample marginal calibration on disjoint streams with transfer-shift evaluation. Detection operating curves, broader calibration, cross-framework and GPU contracts remain open.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] Extend dataset manifests with physical observable, calibration, theoretical versus empirical spectral kind, observation duration, sample interval, model/dependency IDs, independent realization groups and versioned qualification evidence. Reject missing or incompatible fields at scientific-training entry points.
+- [ ] Treat existing analytic covariance draws as numerical estimator fixtures, not qualified detector observations; validate metrics on independently generated time-series-derived periodograms before comparing frameworks.
