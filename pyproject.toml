@@ -9,5 +9,9 @@ description = "Shared framework-neutral scientific machine-learning data contrac
 requires-python = ">=3.10"
 license = {text = "GPL-3.0-only"}
 
+[project.optional-dependencies]
+spectral = ["numpy>=1.26,<3", "gw-core[spectral]==0.1.0.dev0"]
+sklearn-covariance = ["numpy>=2.3,<3", "gw-core[spectral]==0.1.0.dev0", "scipy>=1.17,<2", "scikit-learn>=1.8,<1.9"]
+
 [tool.setuptools.packages.find]
 where = ["src"]

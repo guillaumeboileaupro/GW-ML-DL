@@ -2,6 +2,8 @@
 
 | Repository | Integration role |
 | --- | --- |
-| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Planned required integration dependency |
+| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Optional spectral integration (schema 1) |
 
 Each integration records the compatible release and shared schema version in its manifest. Package dependency constraints are added only after the referenced artifacts and their interfaces are available. Optional GPU, scheduler, model and framework adapters do not prevent basic independent installation.
+
+The optional spectral and sklearn-covariance extras use GW-Core schema 1. The tested core revision, NumPy, SciPy and scikit-learn are pinned in requirements-test.txt. Base contracts remain importable without numerical dependencies.

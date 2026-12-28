@@ -23,3 +23,5 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current spectral research implementation
 
 - Finite predictive-draw ranks and discrete rank histograms complement regression and interval-coverage metrics. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
+
+- ML-02.1 / ML-04.1 (partial): Added Hermitian CSD features, separate noise/signal covariance errors, independent complex Wishart draws and finite-sample marginal calibration on disjoint streams with transfer-shift evaluation. Detection operating curves, broader calibration, cross-framework and GPU contracts remain open.

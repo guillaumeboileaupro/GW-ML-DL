@@ -35,7 +35,8 @@ Own shared datasets, experiment manifests, split rules and metrics. Detector-spe
 ## Checks
 
 ```bash
-PYTHONPATH=src python3 -m unittest discover -s tests -v
+python3 -m pip install -r requirements-test.txt -e ".[sklearn-covariance]"
+python3 -m unittest discover -s tests -v
 ```
 
 See [requirements](SPECIFICATIONS.md), [architecture](ARCHITECTURE.md) and [validation](docs/VALIDATION.md).

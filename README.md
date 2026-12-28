@@ -22,12 +22,13 @@ Python with optional PyTorch, JAX, TensorFlow and scikit-learn backends. Linux i
 
 | Repository | Integration role |
 | --- | --- |
-| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Planned required integration dependency |
+| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Optional spectral integration (schema 1) |
 
 ## Development
 
 ```bash
-PYTHONPATH=src python3 -m unittest discover -s tests -v
+python3 -m pip install -r requirements-test.txt -e ".[sklearn-covariance]"
+python3 -m unittest discover -s tests -v
 ```
 
 - [Requirements](SPECIFICATIONS.md)
@@ -40,3 +41,7 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 ## Licence
 
 GPL-3.0-only. See [LICENSE](LICENSE).
+
+### Component covariance experiments
+
+The optional `spectral` extra supplies framework-neutral mixture contracts, fixed nominal whitening, Hermitian real feature maps, independent proper complex CSD averages and split-conformal marginal calibration. `sklearn-covariance` adds a common scikit-learn benchmark with bounded least squares, Ridge and MLP, full versus diagonal-only observations and independent transfer-shift tests. Install via the pinned test requirements on Python 3.11 or newer. Detector-specific covariance and response components remain in the detector repositories.

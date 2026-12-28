@@ -31,3 +31,9 @@ Scientific results and performance targets are not established by documentation 
 - ML-02.1 / ML-04.1: tests cover exact ties, randomized tie rank support, edge ranks, integer counts and invalid input.
 - For exchangeable truth and draws the theoretical rank is discrete uniform on 0..number_of_draws. A continuous uniform KS test on discrete or correlated draws is not a valid general calibration claim.
 - Marginal ranks and coverage are not sufficient to establish joint posterior calibration.
+
+## Complex covariance experiment protocol
+
+Mixtures use matched GW-Core spectral contracts and nonnegative component weights. Reference whitening uses the nominal sum of autos, never per-realization truth. Full real features retain both quadratures and use sqrt(2) weighting of the off-diagonal entries, preserving the Hermitian Frobenius norm; diagonal-only features deliberately discard cross phase.
+
+Independent positive-frequency proper complex Gaussian outer products are averaged, without a time-series, duration or overlap claim. A 12000-draw test compares the complex expectation to an explicit covariance with absolute normalized tolerance 0.025; tests also check non-admissible inputs and stream isolation. The shared scikit-learn protocol fits only on training groups, calibrates 90% marginal absolute-residual intervals on independent calibration groups using rank ceil(0.9*(n+1)), then reports independent test and transfer-shift coverage, widths, coefficient bias/RMSE, normalized noise/signal CSD errors and last-channel noise PSD error. Bounds are the declared simulation bounds. The bounded least-squares baseline minimizes nominally whitened Frobenius residuals, not an exact Wishart likelihood. Coverage is marginal and not guaranteed under transfer shift. The tests exercise the pipeline; detector benchmarks separately report scientific results.

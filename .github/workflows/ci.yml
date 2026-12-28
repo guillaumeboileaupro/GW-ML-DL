@@ -19,5 +19,12 @@ jobs:
           persist-credentials: false
       - name: Validate repository documents
         run: python3 scripts/check_specification.py
+      - name: Install pinned covariance experiment dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements-test.txt -e ".[sklearn-covariance]"
       - name: Run implementation tests
-        run: PYTHONPATH=src python3 -m unittest discover -s tests -v
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: .venv/bin/python -m unittest discover -s tests -v
