@@ -16,7 +16,9 @@ Framework-neutral metric implementations complement group-aware split contracts:
 
 ## Technology
 
-Python with optional PyTorch, JAX, TensorFlow and scikit-learn backends. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.
+Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
+
+Keep PyTorch/JAX/TensorFlow/scikit-learn training adapters in Python where required; Rust-first production data preparation, inference interfaces, CSD and feature extraction, with C++/GPU where justified. Do not rewrite framework engines.
 
 ## Dependencies
 

@@ -37,3 +37,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **ML-01.2**: Adapt admission metadata to the versioned GW-Core spectral provenance envelope. Test contradictory kind, FFT grid, calibration and source checksum; distinguish estimator segment count from independent coefficient multiplicity. Keep physically approved evidence external to metadata validation.
 - [ ] **ML-04.2**: Add reusable identifiability-negative-control evaluation for distinct latent parameters yielding identical model CSD. Check calibration/rank behavior with unidentifiable nuisance amplitude and distribution shifts before detector-specific scientific comparisons.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Keep PyTorch/JAX/TensorFlow/scikit-learn training adapters in Python where required; Rust-first production data preparation, inference interfaces, CSD and feature extraction, with C++/GPU where justified. Do not rewrite framework engines. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
