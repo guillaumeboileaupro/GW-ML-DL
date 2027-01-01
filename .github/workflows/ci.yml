@@ -28,3 +28,5 @@ jobs:
           OPENBLAS_NUM_THREADS: "1"
           OMP_NUM_THREADS: "1"
         run: .venv/bin/python -m unittest discover -s tests -v
+      - name: Run the documented notebook evidence command
+        run: .venv/bin/python -m gw_ml_dl.evaluation_evidence "$RUNNER_TEMP/evidence"
