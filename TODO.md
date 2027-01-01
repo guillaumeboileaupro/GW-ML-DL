@@ -20,6 +20,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - ML-02.1: Framework-neutral metric implementations complement group-aware split contracts: threshold detection counts, parameter bias and RMSE, log10 PSD reconstruction errors and inclusive interval coverage. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
 
+- ML-01.1: `gw_ml_dl.splits` rejects universes, catalogues or realizations shared across partitions and restricts preprocessing fits to training samples. Close the checkpoint after the Linux CI job passes.
+
 ## Current spectral research implementation
 
 - Finite predictive-draw ranks and discrete rank histograms complement regression and interval-coverage metrics. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
