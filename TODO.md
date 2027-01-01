@@ -10,7 +10,7 @@
 
 Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
 
-- [ ] **ML-01.1 - Define group-aware split manifests**: Partition by independent simulated universe, catalog or time realization, rather than correlated windows. Reject overlap and keep preprocessing fitted to train data.
+- [x] **ML-01.1 - Define group-aware split manifests**: Partition by independent simulated universe, catalog or time realization, rather than correlated windows. Reject overlap and keep preprocessing fitted to train data.
 - [ ] **ML-02.1 - Implement task-specific metrics**: Define PSD reconstruction error, detection operating curves, parameter bias and interval coverage; test zero denominators, masks and aggregation.
 - [ ] **ML-03.1 - Define framework adapter contracts**: Keep training, serialization and hardware execution framework-specific; compare identical data manifests and metric outputs across frameworks.
 - [ ] **ML-04.1 - Evaluate predictive calibration and distribution shift**: Define independent calibration datasets and controlled out-of-distribution cases. Test repeatability and uncertainty coverage against known simulated truth.
@@ -20,7 +20,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - ML-02.1: Framework-neutral metric implementations complement group-aware split contracts: threshold detection counts, parameter bias and RMSE, log10 PSD reconstruction errors and inclusive interval coverage. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
 
-- ML-01.1: `gw_ml_dl.splits` rejects universes, catalogues or realizations shared across partitions and restricts preprocessing fits to training samples. Close the checkpoint after the Linux CI job passes.
+- ML-01.1: `gw_ml_dl.splits` rejects universes, catalogues or realizations shared across partitions and restricts preprocessing fits to training samples. Linux CI passed on PR #6.
 
 ## Current spectral research implementation
 
